@@ -1,5 +1,6 @@
 # local-only: browser profile (cookies), course cache, logs
 /.browser-profile/
+/.claude/
 /data/
 __pycache__/
 *.pyc
